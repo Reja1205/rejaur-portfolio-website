@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { coursework } from "@/lib/coursework";
 
-const courses = Array.from(new Set(coursework.map(item => item.course)));
+const courses = Array.from(new Set<string>(coursework.map(item => item.course)));
 const fieldStyle = "mt-2 block min-h-12 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-white";
 
 export function Coursework() {
@@ -11,6 +11,7 @@ export function Coursework() {
   const [type, setType] = useState("");
   const words = query.toLowerCase().trim().split(/\s+/);
   const filtering = Boolean(query.trim() || type);
+  const [expanded, setExpanded] = useState<string[]>([]);
   const results = coursework.filter(item => {
     const text = [item.course, item.code, item.kind, item.title].join(" ").toLowerCase();
     const category = /lab|packet tracer/i.test(item.kind) ? "labs" : "other";
@@ -37,7 +38,7 @@ export function Coursework() {
           </select>
         </label>
         <button type="button" className="min-h-12 rounded-xl bg-indigo-700 px-4 font-medium text-white hover:bg-indigo-800"
-          onClick={() => { setQuery(""); setType(""); }}>
+          onClick={() => { setQuery(""); setType(""); setExpanded([]); }}>
           Clear filters
         </button>
       </div>
@@ -48,11 +49,25 @@ export function Coursework() {
         const rows = results.filter(item => item.course === course);
         if (!rows.length) return null;
         return (
-          <details key={course + query + type} open={filtering} className="border-t border-slate-300 dark:border-slate-700">
-            <summary className="cursor-pointer py-4 text-lg font-semibold text-indigo-800 dark:text-violet-200">
+          <div key={course} className="border-t border-slate-300 dark:border-slate-700">
+            <button type="button"
+              aria-expanded={filtering || expanded.includes(course)}
+              onClick={() => {
+                if (filtering) {
+                  setQuery("");
+                  setType("");
+                  setExpanded([course]);
+                  return;
+                }
+                setExpanded(current => current.includes(course)
+                  ? current.filter(name => name !== course)
+                  : [...current, course]);
+              }}
+              className="flex w-full items-center justify-between py-4 text-left text-lg font-semibold text-indigo-800 dark:text-violet-200">
               {course} ({rows.length})
-            </summary>
-            <ul className="divide-y divide-slate-200 dark:divide-slate-700">
+              <span aria-hidden="true">{filtering ? "View course" : expanded.includes(course) ? "−" : "+"}</span>
+            </button>
+            <ul hidden={!filtering && !expanded.includes(course)} className="divide-y divide-slate-200 dark:divide-slate-700">
               {rows.map(item => (
                 <li key={item.code + item.title} className="flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
@@ -67,7 +82,7 @@ export function Coursework() {
                 </li>
               ))}
             </ul>
-          </details>
+          </div>
         );
       })}
     </div>
