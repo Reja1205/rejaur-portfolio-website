@@ -339,7 +339,7 @@ export const coursework: CourseworkItem[] = [
     "title": "Using IPSec Tunneling",
     "kind": "Assisted Live Lab",
     "course": "Per Scholas Security+",
-    "documents": []
+    "documents": [{"label":"Study notes (বাংলা)","url":"https://docs.google.com/document/d/1aLTirQvL-XvkfUMm7QNH2C9UgVfQxVsguk-TnVMXsaY/edit?tab=t.0"}]
   },
   {
     "code": "1.5.1",
