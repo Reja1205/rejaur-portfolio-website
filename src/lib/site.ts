@@ -35,7 +35,7 @@ export const site = {
     { label: "Contact", href: "#contact" },
   ],
   stats: [
-    { icon: "monitor", value: "15+", label: "Cisco Packet Tracer labs" },
+    { icon: "monitor", value: "22", label: "Cisco Packet Tracer labs" },
     { icon: "code", value: "MERN", label: "Core stack" },
     { icon: "award", value: "AWS", label: "Cloud Practitioner" },
     { icon: "users", value: "3", label: "Deployed applications" },

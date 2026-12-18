@@ -1,3 +1,4 @@
+import { Coursework } from "@/components/Coursework";
 import { SectionShell } from "@/components/SectionShell";
 
 const labs = [
@@ -26,6 +27,8 @@ export function SecurityLabs() {
     <SectionShell id="labs">
       <div className="p-6 sm:p-10">
         <h2 className="text-3xl font-bold text-indigo-700 dark:text-violet-300">Security labs</h2>
+        <Coursework />
+        <h3 className="mt-10 text-2xl font-semibold">Selected investigations</h3>
         <div className="mt-6 grid gap-7 lg:grid-cols-3">
           {labs.map((lab) => (
             <article key={lab.title} className="flex flex-col gap-4 border-t border-indigo-300 pt-5">
