@@ -208,6 +208,17 @@ export const site = {
   ],
   projects: [
     {
+      title: "Amal Reports",
+      description: "I built a digital report book for MUNA. Members track daily activities, plan each month and submit reports to their assigned supervisor for feedback.",
+      client: "MUNA · Nonprofit",
+      completion: "Live",
+      technologies: "React, Vite, Supabase Auth, PostgreSQL, Resend",
+      challenges: "A supervisor can also be a member. I used row-level security policies to check who owns each report and who is assigned to review it.",
+      category: "Reporting and access control",
+      liveUrl: "https://www.amalreports.com/",
+      caseStudy: "https://rejaur-rahman-security.tinklingpaste16.chatgpt.site/?v=4#amal-reports",
+    },
+    {
       title: "Community Housing Marketplace",
       description:
         "Local-first marketplace to buy, sell, and rent homes within a community: featured listings, search by city/state/ZIP, verified-owner positioning, help guides, and fair-housing aware footer — built for trust without broker noise.",

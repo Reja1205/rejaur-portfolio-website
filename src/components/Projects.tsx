@@ -17,7 +17,7 @@ function projectShots(p: Project): readonly string[] {
   ) {
     return p.gallery as readonly string[];
   }
-  return [p.imageSrc];
+  return "imageSrc" in p ? [p.imageSrc] : [];
 }
 
 export function Projects() {
@@ -41,13 +41,22 @@ export function Projects() {
         <h2 className="text-center font-mono text-3xl font-bold text-indigo-700 sm:text-4xl dark:text-violet-300">
           Full-stack projects
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-center leading-7 text-slate-700 dark:text-slate-300">
-          I built <a className="font-semibold underline underline-offset-4" href="https://www.amalreports.com/">Amal Reports</a> for MUNA using Supabase and Resend. Members track daily habits, generate reports and see their progress over time.
-        </p>
+
 
         <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:items-start">
           <div>
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-slate-200/90 bg-slate-100 shadow-inner dark:border-white/10 dark:bg-slate-950">
+              {"caseStudy" in p ? (
+                <div className="flex h-full flex-col justify-center gap-3 bg-teal-950 px-[8%] text-white">
+                  <span className="text-xs font-semibold uppercase tracking-widest text-teal-200">MUNA · Personal report book</span>
+                  <span className="font-serif text-3xl sm:text-5xl">Amal Reports</span>
+                  <div className="flex flex-wrap gap-2 border-t border-teal-600 pt-3 text-sm">
+                    {["Daily entries", "Monthly plans", "Supervisor review"].map((item) => (
+                      <span key={item} className="rounded-md bg-teal-900 px-2 py-1">{item}</span>
+                    ))}
+                  </div>
+                </div>
+              ) : (
               <Image
                 src={shots[shotIdx] ?? p.imageSrc}
                 alt={`${p.title} — screenshot ${shotIdx + 1} of ${shots.length}`}
@@ -59,6 +68,7 @@ export function Projects() {
                   shots[shotIdx]?.includes("image.thum.io") ?? false
                 }
               />
+              )}
             </div>
 
             {hasGallery ? (
@@ -168,6 +178,13 @@ export function Projects() {
                 <ExternalLink className="h-4 w-4" />
                 Live Demo
               </a>
+              {"caseStudy" in p ? (
+                <>
+                  <a href={p.caseStudy} className="rounded-xl bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800">Read case study</a>
+                  <span className="self-center text-sm text-slate-600 dark:text-slate-300">Private source code</span>
+                </>
+              ) : (
+                <>
               <a
                 href={p.frontendRepo}
                 target="_blank"
@@ -186,6 +203,8 @@ export function Projects() {
                 <FaGithub className="h-4 w-4" />
                 Backend
               </a>
+                </>
+              )}
             </div>
           </div>
         </div>
