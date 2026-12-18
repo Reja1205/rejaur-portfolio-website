@@ -16,9 +16,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rejaur Rahman | Full Stack MERN Developer",
+  title: "Rejaur Rahman | Security & Software",
   description:
-    "Portfolio of Rejaur Rahman — Next.js, Express, MongoDB. E-commerce apps on Vercel; APIs on Render.",
+    "Explore Rejaur Rahman’s Cisco network defense labs, Linux SSH investigations and full-stack projects.",
 };
 
 export default function RootLayout({

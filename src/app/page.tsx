@@ -1,4 +1,5 @@
 import { Header } from "@/components/Header";
+import { SecurityLabs } from "@/components/SecurityLabs";
 import { Hero } from "@/components/Hero";
 import { Stats } from "@/components/Stats";
 import { About } from "@/components/About";
@@ -26,6 +27,7 @@ export default function Home() {
         <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-12 px-4 py-8 sm:px-6 sm:py-12">
           <Hero />
           <Stats />
+          <SecurityLabs />
           <About />
           <Education />
           <Experience />

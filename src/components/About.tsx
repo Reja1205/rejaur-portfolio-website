@@ -33,13 +33,13 @@ export function About() {
             </div>
             <a
               href={site.hero.resumeUrl}
-              download
+
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-indigo-700 dark:bg-violet-600 dark:hover:bg-violet-500"
             >
               <Download className="h-4 w-4" aria-hidden />
-              Download Resume
+              View résumé · PDF
             </a>
           </div>
 

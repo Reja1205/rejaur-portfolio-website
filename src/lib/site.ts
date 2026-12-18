@@ -4,10 +4,10 @@ export const site = {
     logo: "</>",
     name: "Rejaur Rahman",
     fullName: "Rejaur Rahman",
-    role: "Full Stack",
-    roleSuffix: "Web developer",
+    role: "Cybersecurity",
+    roleSuffix: "& Full-Stack Development",
     tagline:
-      "Entry-level full stack MERN developer — I design and build scalable web applications end-to-end, from APIs and databases to responsive UIs. Professional and student forever.",
+      "Cybersecurity trainee at Per Scholas in New York. I build web applications and investigate access issues in network and Linux labs.",
   },
   social: {
     github: "https://github.com/Reja1205",
@@ -18,15 +18,14 @@ export const site = {
   },
   hero: {
     greeting: "Hey, I'm Rejaur",
-    /** PDF in `frontend/public/` — replace the file when you update your resume. */
-    resumeUrl: "/Rejaur-Rahman-Resume.pdf",
+    resumeUrl: "https://rejaur-rahman-security.tinklingpaste16.chatgpt.site/resume.pdf",
     /** JPEG in `frontend/public/` (e.g. `bootcamp_certificate.jpg`) — set to "" to hide the button. */
     bootcampCertificateUrl: "/bootcamp_certificate.jpg",
     imageSrc: "/my_pic.jpeg",
     imageAlt: "Rejaur Rahman — professional headshot",
   },
   nav: [
-    { label: "Home", href: "#home" },
+    { label: "Labs", href: "#labs" },
     { label: "About", href: "#about" },
     { label: "Education", href: "#education" },
     { label: "Experience", href: "#experience" },
@@ -36,46 +35,35 @@ export const site = {
     { label: "Contact", href: "#contact" },
   ],
   stats: [
-    { icon: "monitor", value: "2", label: "Apps deployed (Vercel)" },
+    { icon: "monitor", value: "15+", label: "Cisco Packet Tracer labs" },
     { icon: "code", value: "MERN", label: "Core stack" },
-    { icon: "award", value: "2+", label: "Certs & courses" },
-    { icon: "users", value: "∞", label: "Always learning" },
+    { icon: "award", value: "AWS", label: "Cloud Practitioner" },
+    { icon: "users", value: "3", label: "Deployed applications" },
   ],
   about: {
     title: "About Me",
     hello: "Hello! I'm Rejaur 👋",
     paragraphs: [
-      "I'm an **entry-level full stack developer** specializing in the **MERN stack and Next.js**. I work across authentication, APIs, database design, testing, and responsive interfaces.",
-      "I care about **shipping real apps** you can click through — including **e-commerce** flows with admin dashboards and order management — and I keep leveling up with courses and cloud fundamentals.",
+      "I’m training in **Cybersecurity with AI Tools at Per Scholas** and seeking an entry-level SOC or cybersecurity analyst role in New York.",
+      "Building web applications taught me how a login travels from a browser to an API. In my security labs, I work backwards from a failed login to the network settings, service status and authentication records.",
     ],
     bring: [
-      {
-        title: "Clean Code",
-        desc: "Readable, maintainable patterns that scale with your team.",
-        icon: "brackets",
-      },
-      {
-        title: "Problem Solver",
-        desc: "I break problems down, prototype fast, and iterate with feedback.",
-        icon: "lightbulb",
-      },
-      {
-        title: "Product Focus",
-        desc: "End-to-end thinking from schema and API to UX and deployment.",
-        icon: "target",
-      },
-      {
-        title: "Collaboration",
-        desc: "Clear communication, docs, and PRs teammates enjoy reviewing.",
-        icon: "heart",
-      },
+      { title: "Network defense", desc: "I configured wireless authentication with RADIUS and verified access with assigned accounts.", icon: "brackets" },
+      { title: "Linux investigation", desc: "I reviewed SSH service and login records in an Ubuntu Server VM.", icon: "lightbulb" },
+      { title: "Application security", desc: "I separated administrator and customer permissions in an online store.", icon: "target" },
+      { title: "Community software", desc: "I built Amal Reports with Supabase and Resend so MUNA members can track habits and generate personal reports.", icon: "heart" },
     ],
   },
   education: {
     formal: [
       {
+        range: "Nov 2026 – Mar 2027 (expected)",
+        org: "Per Scholas · Cybersecurity with AI Tools",
+        detail: "Network defense, endpoint security and SIEM fundamentals. Preparing for the CompTIA Security+ exam.",
+      },
+      {
         range: "2015",
-        org: "Bachelor of Business Administration (BBA)",
+        org: "Bachelor of Business Management",
         detail: "National University, Bangladesh.",
       },
     ],
@@ -128,9 +116,21 @@ export const site = {
           "https://www.coursera.org/account/accomplishments/verify/53SY4FGO0DYE",
         certificateLabel: "Show credential",
       },
+      {
+        range: "2026",
+        org: "Cisco Networking Basics",
+        detail: "Routing, switching and IPv4 troubleshooting.",
+        certificateUrl: "https://www.credly.com/badges/3bc03ab7-2fe2-4699-b888-9aec6a52b58d",
+      },
+      {
+        range: "December 2026",
+        org: "Cisco Network Defense",
+        detail: "Completed through Cisco Networking Academy at Per Scholas.",
+        certificateUrl: "https://www.netacad.com/recognitions/verify/3bd8acc2-1401-44a4-9250-afc61fbd9783",
+      },
+      { range: "2026", org: "Google AI Fundamentals", detail: "Responsible use of AI tools and prompt design." },
     ],
-    continuous:
-      "From QA and fundamentals to MERN and the cloud, I keep shipping apps on Vercel and Render while sharpening TypeScript, testing, and production debugging.",
+    continuous: "I’m preparing for CompTIA Security+ (SY0-701) and studying security monitoring at Per Scholas.",
   },
   experiences: [
     {
@@ -160,21 +160,24 @@ export const site = {
     },
     {
       id: "2",
-      company: "Your next role",
-      type: "Open to opportunities",
-      logoLetter: "?",
-      role: "Junior / Full Stack Engineer",
-      location: "Remote or hybrid",
-      rangeLabel: "Open",
-      duration: "—",
+      company: "TS4U IT Engineering Bootcamp",
+      type: "Internship",
+      logoLetter: "T",
+      role: "MERN Stack Developer Intern",
+      location: "Remote · Warren, MI",
+      rangeLabel: "2026",
+      duration: "Internship",
       responsibilities: [
-        "Looking for a team where I can contribute to production features, code review, and shared standards.",
-        "Replace this card in site.ts with your first employer when you land it.",
+        "Built React and Next.js interfaces with Express APIs and MongoDB.",
+        "Implemented JWT authentication and role-based access controls.",
+        "Tested API workflows and troubleshot deployments using GitHub and CI/CD.",
       ],
-      technologies: ["JavaScript", "TypeScript", "React", "Node.js"],
+      technologies: ["React", "Node.js", "Express", "MongoDB"],
     },
   ],
   skillCategories: [
+    { title: "Network security", icon: "globe", items: "Cisco Packet Tracer, AAA, RADIUS, ACLs, IPv4, DNS, DHCP, NAT, routing and switching" },
+    { title: "Systems & access", icon: "server", items: "Ubuntu Server, UTM, OpenSSH, systemctl, journalctl, Windows fundamentals, RBAC and JWT" },
     {
       title: "Front-End",
       icon: "brackets",
@@ -228,7 +231,7 @@ export const site = {
       backendRepo: "https://github.com/Reja1205/community-housing-marketplace",
     },
     {
-      title: "Online Store",
+      title: "BigBag Online Store",
       description:
         "Full-stack e-commerce platform with admin dashboard and order management system — production deployment on Vercel.",
       imageSrc:
@@ -237,7 +240,7 @@ export const site = {
       completion: "Shipped · live",
       technologies: "Next.js, Express, MongoDB, admin dashboard, orders.",
       challenges:
-        "Order lifecycle, admin workflows, and clean separation between storefront and management APIs.",
+        "I fixed CORS preflight issues between Vercel and Render and added GitHub Actions build checks before merging.",
       category: "E-commerce",
       liveUrl: "https://online-store-six-gules.vercel.app",
       frontendRepo: "https://github.com/Reja1205/online-store",

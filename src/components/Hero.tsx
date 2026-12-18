@@ -40,7 +40,7 @@ export function Hero() {
 
         <h1 className="text-4xl font-bold leading-[1.1] tracking-tight text-slate-900 sm:text-5xl dark:text-white">
           <span className="bg-gradient-to-r from-indigo-600 to-sky-600 bg-clip-text text-transparent dark:from-violet-300 dark:to-fuchsia-300">
-            {`{${site.brand.role}}`}
+            {site.brand.role}
           </span>{" "}
           <span className="text-slate-800 dark:text-slate-100">
             {site.brand.roleSuffix}
@@ -49,27 +49,9 @@ export function Hero() {
         </h1>
 
         <p className="max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-400">
-          I build modern web apps with{" "}
-          <span className="font-medium text-indigo-700 dark:text-violet-300">
-            Node.js
-          </span>
-          ,{" "}
-          <span className="font-medium text-indigo-700 dark:text-violet-300">
-            React
-          </span>
-          ,{" "}
-          <span className="font-medium text-indigo-700 dark:text-violet-300">
-            Next.js
-          </span>
-          ,{" "}
-          <span className="font-medium text-indigo-700 dark:text-violet-300">
-            MongoDB
-          </span>
-          , and{" "}
-          <span className="font-medium text-indigo-700 dark:text-violet-300">
-            PostgreSQL
-          </span>
-          .
+          I’m a Per Scholas cybersecurity trainee in Queens, New York. I investigate
+          authentication issues in Cisco and Linux labs and build MERN applications
+          with role-based access controls.
         </p>
 
         <div className="flex flex-wrap gap-2.5">
@@ -86,14 +68,16 @@ export function Hero() {
         <div className="flex flex-col items-start gap-3">
           <a
             href={site.hero.resumeUrl}
-            download
+
             target="_blank"
             rel="noopener noreferrer"
             className={heroCtaClassName}
           >
             <Download className="h-4 w-4" aria-hidden />
-            Download my Resume
+            View résumé · PDF
           </a>
+          <a className="font-semibold text-indigo-700 underline underline-offset-4 dark:text-violet-300" href="#labs">Explore security labs</a>
+          <a className="font-semibold text-indigo-700 underline underline-offset-4 dark:text-violet-300" href="https://rejaur-rahman-security.tinklingpaste16.chatgpt.site/letter.pdf">Sample cover letter · Deloitte SOC L1</a>
           {site.hero.bootcampCertificateUrl ? (
             <a
               href={site.hero.bootcampCertificateUrl}

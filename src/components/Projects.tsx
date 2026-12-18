@@ -39,8 +39,11 @@ export function Projects() {
     <SectionShell id="projects" glow="none">
       <div className="px-6 py-10 sm:px-10 sm:py-12">
         <h2 className="text-center font-mono text-3xl font-bold text-indigo-700 sm:text-4xl dark:text-violet-300">
-          My Recent Works
+          Full-stack projects
         </h2>
+        <p className="mx-auto mt-5 max-w-2xl text-center leading-7 text-slate-700 dark:text-slate-300">
+          I built <a className="font-semibold underline underline-offset-4" href="https://www.amalreports.com/">Amal Reports</a> for MUNA using Supabase and Resend. Members track daily habits, generate reports and see their progress over time.
+        </p>
 
         <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:items-start">
           <div>

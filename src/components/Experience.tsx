@@ -20,9 +20,7 @@ export function Experience() {
         <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,340px)_1fr]">
           <div>
             <p className="text-2xl font-semibold leading-snug text-slate-500 sm:text-3xl dark:text-slate-500">
-              <span className="text-slate-900 dark:text-white">6</span> years of{" "}
-              <span className="text-indigo-600 dark:text-violet-300">passion</span>{" "}
-              for programming techniques
+              Development experience
             </p>
 
             <ul className="mt-8 flex flex-col gap-3">
